@@ -2,8 +2,8 @@
 
 .container {
     display: grid;
-    grid-template-rows: repeat(3, 100px);
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 80px 40px 200px 40px;
+    grid-template-columns: 200px 150px;
 
 }
 
@@ -21,13 +21,13 @@
 
 .caixa3 {
     background-color: blue; 
-    grid-area: 3 / 1 / 4 / -2; 
+    grid-area: 3 / 1 / -2 / -2; 
    
 }
 
 .caixa4 {
     background-color: purple;
-    grid-area: 3 / 3 / 4 / -1 ;
+    grid-area: 3 / -2 / -2 / -1 ;
     
 }
 
